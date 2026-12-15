@@ -16,6 +16,8 @@
 
 </div>
 
+> **Source**: Adapted from [`dsh-ssh-manage`](https://github.com/sunChargedd/dsh-plugins/tree/main/dsh-ssh-manage) in the [sunChargedd/dsh-plugins](https://github.com/sunChargedd/dsh-plugins) repository.
+
 ---
 
 ## What it is

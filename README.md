@@ -16,6 +16,8 @@
 
 </div>
 
+> **来源**：本项目改编自 [sunChargedd/dsh-plugins](https://github.com/sunChargedd/dsh-plugins) 仓库中的 [`dsh-ssh-manage`](https://github.com/sunChargedd/dsh-plugins/tree/main/dsh-ssh-manage)。
+
 ---
 
 ## 这是什么
